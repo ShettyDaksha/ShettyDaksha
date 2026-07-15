@@ -67,10 +67,10 @@ A web-based placement management platform designed for colleges.
 
 - Student Authentication
 - Company Management
-- Resume Upload
 - Placement Drives
 - Job Applications
 - Admin Dashboard
+- Poster Generation
 - Placement Analytics
 
 **Tech Stack**
